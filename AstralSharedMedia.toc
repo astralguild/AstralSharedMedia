@@ -1,7 +1,7 @@
-## Interface: 120007, 120105
+## Interface: 120007, 120105, 120107
 ## Title: Astral |cffffffffShared|r|cff1eff00Media|r
 ## Author: Terra
-## Version: 1.107
+## Version: 1.108
 ## Category-enUS: |cffFF0000Astral|r Addons
 ## X-Curse-Project-ID: 628753
 ## X-Wago-ID: LvNA0BGo
